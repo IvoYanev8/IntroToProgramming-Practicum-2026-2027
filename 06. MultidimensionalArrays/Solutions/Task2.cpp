@@ -37,9 +37,7 @@ void transposeMatrix(int matrix[][MAX_SIZE_ROWS], size_t size) {
     
     for (size_t i = 0; i < size; i++) {
         for (size_t j = i+1; j < size; j++) {
-            if (i != j) {
                 mySwap(matrix[i][j], matrix[j][i]);
-            }
         }
     }
    
